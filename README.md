@@ -1,0 +1,34 @@
+# Foundry Journey - Week 3 Mission
+
+This repository contains my progress for Week 3 of the Web3 Infrastructure learning path, focusing on Ethereum development tools using Foundry.
+
+## Tasks Accomplished
+- [x] Initialized Foundry development environment.
+- [x] Deployed `Counter.sol` smart contract to a local Anvil node.
+- [x] Interacted with the contract using `cast send` to increment the state.
+- [x] Verified the contract state using `cast call`.
+
+## Technical Challenges
+During the process, I encountered a port collision on `8545` caused by an active Docker daemon. I successfully resolved this by identifying the conflicting process and stopping the Docker containers to allow Anvil to bind to the port.
+
+## Commands Used
+### Deploy
+```shell
+forge create src/Counter.sol:Counter --rpc-url http://localhost:8545 --private-key <PRIVATE_KEY> --broadcast
+
+```
+### Interaction (Increment)
+```shell
+cast send <CONTRACT_ADDRESS> "increment()" --rpc-url http://localhost:8545 --private-key <PRIVATE_KEY>
+
+```
+### Verification
+```shell
+cast call <CONTRACT_ADDRESS> "number()(uint256)" --rpc-url http://localhost:8545
+
+```
+## Tools Version
+ * forge 0.2.0
+ * cast 0.2.0
+ * anvil 0.2.0
+```
