@@ -2,6 +2,13 @@
 
 This repository contains my progress for Week 3 of the Web3 Infrastructure learning path, focusing on Ethereum development tools using Foundry.
 
+### Hardware Specifications
+* **Machine:** Lenovo V110
+* **OS:** Arch Linux (Sway WM)
+* **CPU:** AMD A9-9420 Radeon R5 dual-core
+* **RAM:** 12GB
+* **Storage:** 500GB Samsung 870 EVO SSD
+
 ## Tasks Accomplished
 - [x] Initialized Foundry development environment.
 - [x] Deployed `Counter.sol` smart contract to a local Anvil node.
