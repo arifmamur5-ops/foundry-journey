@@ -35,7 +35,7 @@ cast call <CONTRACT_ADDRESS> "number()(uint256)" --rpc-url http://localhost:8545
 
 ```
 ## Tools Version
- * forge 0.2.0
- * cast 0.2.0
- * anvil 0.2.0
+ * forge v1.7.0
+ * cast v1.7.0
+ * anvil v1.7.0
 ```
